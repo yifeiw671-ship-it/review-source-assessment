@@ -39,14 +39,14 @@ Short excerpts were still visible under “Sound quality.” Clicking
 “Read more” redirected me to Amazon’s sign-in page. I could not read
 the full review while signed out.
 
-**Product 3 Dec. 4, 2026, 11:30 a.m. ET — Apple AirPods Pro 3 (Product 3)**
+**Product 3 Dec. 4, 2026, 11:30 a.m. ET — Apple AirPods Pro 3**
 I revisited the product page in Chrome Incognito while signed out.
 The overall rating remained 4.4 out of 5, and the global rating count
 increased from 18,365 to 18,787. Selecting “Sound quality” displayed
 four short review excerpts from clicking "read more". The page still 
 prompted me to sign in to see customer reviews.
 
-**Product 4 Dec. 4, 2026, 11:33 a.m. ET — Amazon Echo Dot (Product 4)**
+**Product 4 Dec. 4, 2026, 11:33 a.m. ET — Amazon Echo Dot**
 I revisited the product page in Chrome Incognito while signed out.
 The overall rating increased from 4.1 to 4.3 out of 5, and the number
 of global ratings increased from 81 to 121. Selecting “Sound quality”
