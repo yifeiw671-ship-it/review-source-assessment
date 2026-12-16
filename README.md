@@ -160,3 +160,71 @@ I clicked “more” on an individual user review, and the full text opened in a
 Pending. Programmatic retrieval and repeatability have yet to be tested.
 
 [Spotify on the Apple App Store](https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?platform=iphone&see-all=reviews)
+
+
+### Google Play — Airbnb
+
+**Test date:** December 16, 2026  
+**Storefront:** United States  
+**Access:** Chrome Incognito, signed out
+
+#### Method
+
+I opened the Airbnb listing and viewed the “Phone” reviews in the ratings and reviews window. The page used a Chinese-language interface,
+and the review window showed “Most relevant” as the selected sort order.
+
+#### Observed results
+
+- **Listing summary:** Google Play displayed an overall rating of 4.5/5 and approximately 1.95 million reviews.
+- **Manual sample:** I checked three distinct reviews. All three displayed review text, individual star ratings, full calendar dates,
+  and reviewer display names. A helpful-vote count was visible on one of the three.
+- **Content:** The reviews discussed host messaging, map integration, the ease of using the app, and customer support.
+- **Fields not visible:** No time of day or review ID was visible in the review window.
+
+#### Programmatic retrieval
+
+Pending. Programmatic retrieval and repeatability have yet to be tested.
+
+[Airbnb on Google Play](https://play.google.com/store/apps/details?gl=US&id=com.airbnb.android)
+
+### Apple App Store — Airbnb
+
+**Test date:** December 16, 2026  
+**Storefront:** United States  
+**Access:** Chrome Incognito, signed out
+
+#### Method
+
+I opened Airbnb’s “Ratings & Reviews” page in the iPhone storefront.
+I clicked “more” on one user review and could read its full text in a pop-up without signing in.
+
+#### Observed results
+
+- **Listing summary:** The App Store displayed an overall rating of 4.8/5 and approximately 704,000 ratings.
+- **Manual sample:** The review cards showed titles, review text, individual star ratings, and reviewer display names. Visible dates
+  showed the month and day. The expanded review displayed the same fields alongside its full text.
+- **Content:** The reviews discussed booking features, account access, customer support, and experiences with hosts and stays.
+- **Fields not visible:** No year, time of day, or review ID was visible in the expanded review I checked.
+
+#### Programmatic retrieval
+
+Pending. Programmatic retrieval and repeatability have yet to be tested.
+
+[Airbnb on the Apple App Store](https://apps.apple.com/us/app/airbnb/id401626263?see-all=reviews&platform=iphone)
+
+### Summary of Manual Store Checks
+
+I checked Duolingo, Spotify, and Airbnb across Google Play and the
+Apple App Store in Chrome Incognito while signed out. Both stores
+displayed individual review text, star ratings, and date information.
+On the Apple App Store, the “more” links I tested opened the full review
+without requiring sign-in. Exact timestamps and review IDs were not
+visible in the browser views I inspected.
+
+The next step is to identify a retrieval method that fits each store’s
+usage conditions. For any suitable method, I will retrieve a small
+sample, record which fields are returned, and repeat the test using
+the same settings. Those results will inform the recommendation for
+the next phase.
+
+
